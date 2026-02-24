@@ -1,0 +1,23 @@
+# Soybean Oil Procurement Config
+paths:
+  data_dir: "."
+  flat_prime_file: "FLAT_PRIME_UNIFIED.csv"
+  option_file: "OptionStrikeMatrix.csv"
+  output_dir: "outputs"
+
+business_assumptions:
+  quantity_tons: 18000
+  contracts: 660
+  conversion_factor: 22.04622
+
+monte_carlo:
+  num_paths: 10000
+  horizon_days: 100   # Days until physical delivery/fixing
+  seed: 42
+
+options:
+  risk_free_rate: 0.04   # 4%
+  transaction_cost_per_contract: 5.0  # Optional, USD
+
+strategies:
+  partial_basis_fixation_pcts: [0.25, 0.50, 0.75]

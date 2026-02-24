@@ -1,0 +1,25 @@
+=== DATA QUALITY REPORT ===
+
+1. HISTORICAL PRICES
+Shape: (1553, 14)
+Date Range: 2020-01-03 to 2026-02-23
+Number of Missing Values in processed: 0
+
+Summary Stats:
+              FLAT        PRIME    CBOT_conv        BASIS
+count  1553.000000  1553.000000  1553.000000  1553.000000
+mean   1041.831236  1049.789891  1134.003612    -3.819871
+std     247.407854   255.029556   278.795774     5.602836
+min     562.400000   552.698735   558.651215   -21.000000
+25%     888.030000   894.194683   963.860738    -8.100000
+50%     998.040000  1005.528094  1124.798144    -2.350000
+75%    1204.610000  1210.778402  1346.142193     0.700000
+max    1853.660000  1948.885848  1909.202652     6.000000
+
+2. OPTIONS DATA
+Shape: (51, 46)
+Strikes Range: 47.5 to 72.5
+Number of Missing Values: 646
+
+Available Columns:
+Call Volatility, Call Theo Price, Call Delta, Call Gamma, Call Vega, Call Theta, Call Rho, Call Time, Call Value, Call Vol, Call O.Int, Call Open, Call High, Call Low, Call Chg, Call Close, Call Bid, Call Bid Size, Call Ask, Call Ask Size, Call Last, Strike, Put Last, Put Bid, Put Bid Size, Put Ask, Put Ask Size, Put Close, Put Chg, Put Open, Put High, Put Low, Put O.Int, Put Vol, Put Value, Put Time, Put Volatility, Put Theo Price, Put Delta, Put Gamma, Put Vega, Put Theta, Put Rho, Unnamed: 43, Strike_CBOT, Call Premium
