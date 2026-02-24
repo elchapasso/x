@@ -5,3 +5,4 @@ scipy
 plotly
 openpyxl
 pyyaml
+matplotlib
